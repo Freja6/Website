@@ -1,0 +1,134 @@
+/*************** Reset *********************/
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+}
+
+img {
+  width: 100%;
+  height: auto;
+  display: block;
+}
+
+@font-face {
+  font-family: "KronaOne";
+  src: format(
+    "https://fonts.googleapis.com/css2?family=Krona+One&display=swap"
+  );
+  font-weight: normal;
+  font-style: italic;
+}
+header {
+  position: sticky;
+  top: 0;
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  padding: 20px;
+  background-color: #d516d1;
+  box-shadow: #333333;
+}
+.logo {
+  width: 150px;
+  height: auto;
+}
+
+a {
+  color: rgb(10, 182, 239);
+  text-decoration: none;
+}
+
+a:hover {
+  text-decoration: underline;
+}
+
+img {
+  width: 20%;
+  height: auto;
+  display: block;
+}
+
+main {
+  padding: 2%;
+}
+img {
+  width: 300px;
+  height: auto;
+  display: block;
+}
+
+main {
+  padding: 2%;
+}
+
+@media (min-width: 700px) {
+  h2 {
+    font-size: 2.25rem;
+    /* Add responsive styles for h1 here */
+  }
+  main {
+    padding: 4%;
+  }
+}
+
+p {
+  /* Example styles, update as needed */
+  border: 2px solid #d516d1;
+  color: #d516d1;
+}
+.logo img {
+  width: 120px;
+  height: auto;
+  display: block;
+  margin: 20px auto;
+}
+
+.menu {
+  display: flex;
+  list-style: none;
+  margin: 0;
+  padding: 0;
+}
+
+.menu li {
+  margin-right: 20px;
+}
+
+.menu li:last-child {
+  margin-right: 0;
+}
+
+.menu a {
+  display: block;
+  padding: 10px;
+  color: #333333;
+  text-decoration: none;
+  transition: color 0.3s;
+  text-align: end;
+}
+header {
+  position: sticky;
+  top: 0;
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  padding: 20px;
+  background-color: #d516d1;
+  box-shadow: #333333;
+}
+
+.menu a:hover {
+  color: #1308de;
+}
+
+header {
+  position: sticky;
+  top: 0;
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  padding: 20px;
+  background-color: rgb(69, 148, 168);
+  box-shadow: 0 10px 10px rgba(0, 0, 0, 0.1);
+}

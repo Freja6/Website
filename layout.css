@@ -1,0 +1,107 @@
+/************************ generel ****************************/
+
+main {
+  max-width: 1200px;
+  margin-inline: auto;
+  background-color: antiquewhite;
+}
+
+/************************ mobile site ****************************/
+
+.grid_1-1-1-1 {
+  display: grid;
+  grid-template-columns: 1fr 1fr;
+  gap: 10px;
+  background-color: antiquewhite;
+}
+
+.pic1,
+.pic2,
+.pic3,
+.pic4,
+.pic5,
+.pic6 {
+  grid-column: span 2;
+  grid-row: auto;
+}
+/************************ Desktop ****************************/
+
+@media (min-width: 840px) {
+  .grid_2-1 {
+    display: grid;
+    grid-template-columns: 2fr 1fr;
+    gap: 20px;
+    background-color: antiquewhite;
+  }
+
+  .grid_1-1 {
+    display: grid;
+    grid-template-columns: 2fr 1fr;
+    gap: 20px;
+    background-color: antiquewhite;
+  }
+  .order {
+    order: -1;
+  }
+  .grid_5-3 {
+    display: grid;
+    grid-template-columns: 5fr 3fr;
+    gap: 20px;
+  }
+  .grid_2-3 {
+    display: grid;
+    grid-template-columns: 2fr 3fr;
+    gap: 20px;
+  }
+
+  .grid_3-2 {
+    display: grid;
+    grid-template-columns: 3fr 2fr;
+    gap: 20px;
+  }
+
+  /********* galleri ***********/
+  .grid_1-1-1-1 {
+    grid-template-columns: 1fr 1fr 1fr 1fr;
+    background-color: antiquewhite;
+  }
+  .grid_1-1-1-1 img {
+    object-fit: cover;
+    align-self: stretch;
+  }
+
+  .order {
+    order: -1;
+  }
+
+  .pic1 {
+    grid-row: span 2;
+  }
+  .pic5 {
+    grid-column: span 1;
+  }
+  .pic6 {
+    grid-column: span 3;
+  }
+}
+
+/************** komponenter ***********/
+.grid_1-1-1 {
+  display: grid;
+  grid-template-columns: 1fr 1fr 1fr;
+  gap: 10px;
+  background-color: antiquewhite;
+}
+
+.flex_col {
+  display: flex;
+  flex-direction: column;
+  min-width: 300px;
+  border: 1px solid;
+}
+
+.flex_col .last {
+  margin-top: auto;
+  padding: 5%;
+  text-align: center;
+}
